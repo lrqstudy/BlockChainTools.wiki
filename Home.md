@@ -1,4 +1,4 @@
-区块链行业常用工具简约版
+区块链行业常用工具简约版   
 1 [云币网 https://yunbi.com](https://yunbi.com) 国内靠谱的区块链资产交易及资讯平台        
 2 [我的优酷自频道地址 http://i.youku.com/lrqstudy] (http://i.youku.com/lrqstudy)给新人录制了一些基础操作视频，需要的请自取   
 3 [比特币交易记录查询网址https://blockchain.info/ ](https://blockchain.info/ )        
