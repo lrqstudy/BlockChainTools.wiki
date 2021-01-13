@@ -1,4 +1,4 @@
-# Halo_On_Zcash_Translation 
+# Halo_On_Zcash_Translation_Chinese 
 
 
 ## 0. 前言
